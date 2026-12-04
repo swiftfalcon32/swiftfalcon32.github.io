@@ -1,0 +1,1307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>老挝姑娘太好玩了_老挝姑娘日常生活纪实_东南亚人文旅行视频</title>
+<meta name="description" content="老挝姑娘太好玩了官方网站，专注东南亚人文旅行与生活纪实视频，汇聚原创高清内容与优质创作者，呈现真实温暖的老挝姑娘日常故事与在地文化。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4a259'/%3E%3Ccircle cx='32' cy='26' r='11' fill='%23fff3e2'/%3E%3Cpath d='M14 58c2-12 10-18 18-18s16 6 18 18z' fill='%23fff3e2'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --amber:#e08a2e;
+    --amber-deep:#b8671a;
+    --cream:#fdf7ec;
+    --cream-2:#f8ecda;
+    --ink:#33261a;
+    --ink-soft:#6b5844;
+    --line:#ead9c2;
+    --leafl:#5f7a4b;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(150,100,40,.12);
+    --stick:112px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  section{scroll-margin-top:var(--stick)}
+
+  /* ===== 吸顶区 ===== */
+  .stick-top{position:sticky;top:0;z-index:60}
+  .notice{
+    background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+    color:#fff8ee;font-size:13.5px;letter-spacing:.2px;
+  }
+  .notice .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden}
+  .notice .tag{
+    flex:0 0 auto;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);
+    border-radius:999px;padding:1px 10px;font-size:12px;font-weight:600;
+  }
+  .notice-roll{flex:1 1 auto;min-width:0;position:relative;height:22px;overflow:hidden}
+  .notice-roll span{position:absolute;inset:0;display:flex;align-items:center;opacity:0;transition:opacity .5s,transform .5s;transform:translateY(8px);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+  .notice-roll span.on{opacity:1;transform:none}
+  .notice a.more{flex:0 0 auto;border-bottom:1px solid rgba(255,255,255,.6);font-size:12.5px;padding-bottom:1px}
+
+  header.site{
+    background:rgba(253,247,236,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:18px;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:.5px}
+  .logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--amber),#f6c66b);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow)}
+  .logo small{display:block;font-size:11px;font-weight:500;color:var(--ink-soft);letter-spacing:1px}
+
+  nav.main{margin-left:auto;display:flex;gap:4px;align-items:center}
+  nav.main a{padding:7px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);transition:.2s}
+  nav.main a:hover{background:var(--cream-2);color:var(--amber-deep)}
+  .nav-toggle{display:none}
+
+  .search{position:relative;display:flex;align-items:center}
+  .search input{
+    width:190px;padding:9px 36px 9px 14px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:13.5px;color:var(--ink);outline:none;transition:.25s;
+  }
+  .search input:focus{width:230px;border-color:var(--amber);box-shadow:0 0 0 3px rgba(224,138,46,.15)}
+  .search button{position:absolute;right:6px;width:26px;height:26px;display:grid;place-items:center;color:var(--amber-deep);font-size:15px}
+  .search-hint{
+    position:absolute;top:46px;right:0;width:290px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;box-shadow:var(--shadow);padding:8px;font-size:13px;color:var(--ink-soft);display:none;z-index:80;
+  }
+  .search-hint.on{display:block}
+  .search-hint b{color:var(--amber-deep)}
+
+  /* ===== 首屏：6:4 大幅图文 ===== */
+  .hero{padding:54px 0 46px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;left:-140px;top:-120px;width:430px;height:430px;border-radius:50%;
+    background:radial-gradient(circle,rgba(246,198,107,.35),transparent 70%);
+  }
+  .hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;position:relative}
+  .hero h1{font-size:clamp(30px,3.6vw,46px);line-height:1.24;letter-spacing:1px;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--amber-deep);position:relative}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(246,198,107,.5);z-index:-1;border-radius:4px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;color:var(--amber-deep);font-weight:600;margin-bottom:18px}
+  .kicker i{width:7px;height:7px;border-radius:50%;background:var(--leafl);display:block}
+  .lede{color:var(--ink-soft);font-size:15.5px;margin:18px 0 22px;max-width:38em}
+  .stats{display:flex;gap:26px;flex-wrap:wrap;margin:22px 0 26px;padding:16px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+  .stats div{min-width:96px}
+  .stats b{display:block;font-size:26px;color:var(--amber-deep);line-height:1.2;font-weight:800}
+  .stats span{font-size:12.5px;color:var(--ink-soft);letter-spacing:.5px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:7px;padding:11px 22px;border-radius:999px;font-size:14.5px;font-weight:600;transition:.22s}
+  .btn.solid{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(224,138,46,.32)}
+  .btn.solid:hover{background:var(--amber-deep);transform:translateY(-2px)}
+  .btn.ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--amber);color:var(--amber-deep)}
+
+  .hero-art{position:relative}
+  .hero-art .frame{
+    border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(150,100,40,.22);
+    border:6px solid #fff;transform:rotate(1.2deg);
+  }
+  .hero-art .frame img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+  .hero-art .badge{
+    position:absolute;left:-18px;bottom:26px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:13px;font-weight:600;color:var(--ink);
+  }
+  .hero-art .badge small{display:block;color:var(--ink-soft);font-weight:400;font-size:11.5px}
+  .hero-art .ring{
+    position:absolute;right:-14px;top:-14px;width:78px;height:78px;border-radius:50%;
+    background:var(--leafl);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700;
+    text-align:center;line-height:1.3;box-shadow:var(--shadow);transform:rotate(8deg);
+  }
+
+  /* ===== 通用标题 ===== */
+  .sec{padding:52px 0}
+  .sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(22px,2.4vw,29px);letter-spacing:.5px;line-height:1.3}
+  .sec-head h2 span{color:var(--amber-deep)}
+  .sec-head p{color:var(--ink-soft);font-size:14px;max-width:44em}
+  .sec-head .rule{flex:1 1 60px;height:1px;background:var(--line);margin-bottom:8px;min-width:30px}
+  .more-link{font-size:13.5px;color:var(--amber-deep);border-bottom:1px solid rgba(184,103,26,.4);white-space:nowrap;margin-bottom:4px}
+
+  /* ===== 焦点 + 视频列表 ===== */
+  .focus-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px}
+  .focus-main{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .focus-main .cover{position:relative}
+  .focus-main .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .play-pill{position:absolute;left:14px;bottom:14px;background:rgba(51,38,26,.82);color:#ffe9c9;font-size:12px;padding:4px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
+  .focus-body{padding:20px 22px 22px}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .tag{font-size:11.5px;padding:2px 9px;border-radius:999px;background:var(--cream-2);color:var(--amber-deep);border:1px solid #f0dfc6}
+  .focus-body h3{font-size:19px;line-height:1.5;margin-bottom:8px}
+  .focus-body p{font-size:14px;color:var(--ink-soft)}
+  .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft);margin-top:14px;align-items:center}
+  .meta .who{display:flex;align-items:center;gap:7px}
+  .mini-ava{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff}
+  .acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+  .act{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:var(--ink-soft);transition:.2s;background:#fff}
+  .act:hover{border-color:var(--amber);color:var(--amber-deep)}
+  .act.on{background:#fdeee0;border-color:var(--amber);color:var(--amber-deep);font-weight:600}
+
+  .vlist{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .vitem{
+    background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;
+    transition:.22s;display:flex;gap:14px;align-items:flex-start;
+  }
+  .vitem:hover{transform:translateX(4px);border-color:#e8c79b;box-shadow:var(--shadow)}
+  .vitem .idx{flex:0 0 26px;font-weight:800;color:var(--amber);font-size:16px;padding-top:2px}
+  .vitem .vt{min-width:0;flex:1}
+  .vitem h3{font-size:15px;line-height:1.5;margin-bottom:4px}
+  .vitem p{font-size:12.8px;color:var(--ink-soft);margin-bottom:6px}
+  .vitem .meta{margin-top:4px;font-size:12px}
+
+  /* ===== 专题 ===== */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+    display:flex;flex-direction:column;transition:.24s;position:relative;overflow:hidden;
+  }
+  .topic::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--cream-2);opacity:.7}
+  .topic:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e8c79b}
+  .topic .st{font-size:11.5px;color:var(--leafl);font-weight:700;letter-spacing:.5px;margin-bottom:8px}
+  .topic h3{font-size:17.5px;line-height:1.5;margin-bottom:8px;position:relative}
+  .topic p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+  .topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13px;margin-top:auto}
+  .topic li{display:flex;gap:8px;color:var(--ink-soft);line-height:1.55}
+  .topic li::before{content:"▸";color:var(--amber);flex:0 0 auto}
+  .topic .pill{position:absolute;right:16px;top:16px;font-size:11px;background:var(--cream-2);color:var(--amber-deep);padding:2px 9px;border-radius:999px;z-index:1}
+
+  /* ===== 关键词解析（长文） ===== */
+  .analyze{background:#fff;border-radius:22px;border:1px solid var(--line);padding:clamp(24px,4vw,46px);box-shadow:var(--shadow)}
+  .analyze-head{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+  .analyze-head .num{font-size:13px;font-weight:800;color:var(--amber-deep);border:1px solid #eecf9f;background:#fdf1e1;border-radius:8px;padding:3px 10px}
+  .analyze h2{font-size:clamp(21px,2.3vw,27px)}
+  .analyze h3{font-size:17.5px;margin:26px 0 8px;color:var(--amber-deep);display:flex;gap:9px;align-items:baseline}
+  .analyze h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--leafl);flex:0 0 auto;transform:rotate(45deg)}
+  .analyze p{font-size:14.6px;color:#4b3c2c;margin-bottom:10px}
+  .analyze .quote{
+    border-left:3px solid var(--amber);background:#fdf7ec;border-radius:0 12px 12px 0;
+    padding:14px 18px;font-size:14px;color:var(--ink-soft);margin:18px 0;
+  }
+  .ana-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .ana-cols > div{min-width:0}
+
+  /* ===== 作者：双列简介 ===== */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .author{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+    display:flex;gap:16px;transition:.24s;min-width:0;
+  }
+  .author:hover{border-color:#e8c79b;box-shadow:var(--shadow);transform:translateY(-3px)}
+  .author .big-ava{
+    flex:0 0 62px;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;
+    font-size:22px;font-weight:800;color:#fff;box-shadow:inset 0 -6px 14px rgba(0,0,0,.12);
+  }
+  .author .ai{min-width:0}
+  .author h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .author .badge-s{font-size:10.5px;font-weight:600;color:var(--leafl);border:1px solid #cddabf;background:#f2f7ec;border-radius:999px;padding:0 7px}
+  .author .field{font-size:12.5px;color:var(--amber-deep);margin:2px 0 6px}
+  .author p{font-size:13px;color:var(--ink-soft)}
+  .author .nums{display:flex;gap:16px;font-size:12px;color:var(--ink-soft);margin-top:10px;flex-wrap:wrap}
+  .author .nums b{color:var(--ink);font-size:13.5px}
+  .author .lnk{font-size:12.5px;color:var(--amber-deep);border-bottom:1px dashed rgba(184,103,26,.45);display:inline-block;margin-top:10px}
+
+  /* ===== 榜单 / 图文索引 ===== */
+  .rank-wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px}
+  .rank-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px 6px;box-shadow:var(--shadow)}
+  .rank-card .rh{display:flex;gap:10px;padding:14px 16px;font-size:14px;font-weight:700;border-bottom:1px dashed var(--line);align-items:center;flex-wrap:wrap}
+  .rank-card .rh .chipbtn{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--ink-soft)}
+  .rank-card .rh .chipbtn.on{background:var(--amber);border-color:var(--amber);color:#fff}
+  .rank-list{list-style:none;padding:6px 8px 10px}
+  .rank-list li{display:flex;gap:12px;padding:11px 10px;border-radius:10px;align-items:center;transition:.2s}
+  .rank-list li:hover{background:var(--cream-2)}
+  .rank-list .no{width:22px;text-align:center;font-weight:800;color:var(--ink-soft);font-size:14px}
+  .rank-list li:nth-child(1) .no{color:#c9862a}
+  .rank-list li:nth-child(2) .no{color:#8a949e}
+  .rank-list li:nth-child(3) .no{color:#b58366}
+  .rank-list .rt{flex:1;min-width:0;font-size:14px;line-height:1.5}
+  .rank-list .rt small{display:block;color:var(--ink-soft);font-size:12px}
+  .rank-list .heat{font-size:12px;color:var(--amber-deep);font-weight:700;white-space:nowrap}
+
+  .index-list{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .index-list li{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;display:flex;gap:14px;align-items:center;transition:.22s}
+  .index-list li:hover{border-color:#e8c79b;transform:translateX(3px)}
+  .index-list .ico{flex:0 0 42px;width:42px;height:42px;border-radius:11px;background:var(--cream-2);display:grid;place-items:center;font-size:18px}
+  .index-list h3{font-size:14.5px;margin-bottom:2px}
+  .index-list p{font-size:12.5px;color:var(--ink-soft)}
+
+  /* ===== 评论：短评列表 ===== */
+  .cmt{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px;
+    transition:.22s;
+  }
+  .cmt:hover{border-color:#e8c79b}
+  .cmt .ch{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .cmt .ch .cava{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+  .cmt .ch b{font-size:14px}
+  .cmt .ch span{font-size:12px;color:var(--ink-soft)}
+  .cmt p{font-size:14px;color:#4b3c2c}
+  .cmt .cf{display:flex;gap:14px;margin-top:10px;font-size:12.5px;color:var(--ink-soft)}
+  .cmt .cf button{color:var(--ink-soft);transition:.2s}
+  .cmt .cf button:hover{color:var(--amber-deep)}
+  .cmt .cf button.on{color:var(--amber-deep);font-weight:600}
+  .cmt-star{color:#d99a3d;font-size:13px;letter-spacing:1px}
+
+  /* ===== FAQ ===== */
+  .faq-list{display:flex;flex-direction:column;gap:10px;max-width:900px;margin:0 auto}
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 18px;transition:.2s}
+  details.faq[open]{border-color:#e8c79b;box-shadow:var(--shadow)}
+  details.faq summary{list-style:none;cursor:pointer;padding:16px 0;font-size:14.8px;font-weight:600;display:flex;align-items:center;gap:12px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::before{content:"＋";color:var(--amber);font-weight:800;flex:0 0 auto}
+  details.faq[open] summary::before{content:"－"}
+  details.faq .fa{padding:0 0 16px 26px;font-size:13.8px;color:var(--ink-soft)}
+  details.faq .fa a{color:var(--amber-deep);border-bottom:1px dashed}
+
+  /* ===== 动态 / 合作 ===== */
+  .dyn-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+  .timeline{position:relative;padding-left:22px}
+  .timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--amber),var(--line))}
+  .tl-item{position:relative;padding-bottom:20px}
+  .tl-item::before{content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--cream);border:2px solid var(--amber)}
+  .tl-item time{font-size:12px;color:var(--amber-deep);font-weight:700;letter-spacing:.4px}
+  .tl-item h3{font-size:15px;margin:2px 0 4px}
+  .tl-item p{font-size:13px;color:var(--ink-soft)}
+
+  .partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .partner{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:10px;align-items:center;
+    font-size:13.5px;font-weight:600;transition:.2s;
+  }
+  .partner:hover{border-color:var(--amber);transform:translateY(-2px)}
+  .partner .pm{flex:0 0 32px;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:13px;color:#fff;font-weight:800}
+
+  /* ===== 投稿 ===== */
+  .submit-band{
+    background:linear-gradient(120deg,#3c2c1c,#5a4026);border-radius:22px;color:#ffe9c9;
+    padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;
+  }
+  .submit-band h2{font-size:clamp(20px,2.3vw,26px);margin-bottom:10px;color:#fff}
+  .submit-band p{font-size:14px;color:#e6cfae}
+  .submit-band .btn.solid{background:#f0b45c;color:#3c2c1c}
+  .submit-band .btn.solid:hover{background:#ffcb7d}
+  .submit-side{display:flex;flex-direction:column;gap:10px;font-size:13px;color:#e6cfae}
+  .submit-side div{display:flex;gap:9px;align-items:center}
+  .submit-side i{width:6px;height:6px;border-radius:50%;background:#f0b45c;display:block;flex:0 0 auto}
+
+  /* ===== 页脚 ===== */
+  footer.site{background:#2b2016;color:#c9b9a4;padding:48px 0 22px;margin-top:20px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:30px}
+  footer h4{color:#f0dcc0;font-size:14.5px;margin-bottom:12px;letter-spacing:.5px}
+  footer .flogo{display:flex;align-items:center;gap:10px;color:#ffe9c9;font-weight:800;font-size:17px;margin-bottom:12px}
+  footer .flogo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--amber),#f6c66b);display:grid;place-items:center;color:#fff}
+  footer p{font-size:13px;line-height:1.85}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:13px}
+  footer ul a:hover{color:#f0b45c}
+  .fcopy{border-top:1px solid #43352a;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#9c8b77}
+
+  /* ===== 浮动按钮 / Toast / 弹窗 ===== */
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--amber);color:#fff;
+    display:grid;place-items:center;font-size:18px;box-shadow:0 8px 22px rgba(224,138,46,.4);
+    opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--amber-deep);transform:translateY(-3px)}
+
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#33261a;color:#ffe9c9;
+    padding:10px 20px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:120;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(40,29,18,.55);backdrop-filter:blur(3px);
+    display:none;place-items:center;z-index:100;padding:20px;
+  }
+  .modal-mask.on{display:grid}
+  .modal{
+    background:var(--cream);border-radius:18px;width:min(520px,100%);padding:26px 26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+    max-height:86vh;overflow:auto;border:1px solid var(--line);
+  }
+  .modal h3{font-size:18px;margin-bottom:8px}
+  .modal p.sub{font-size:13.5px;color:var(--ink-soft);margin-bottom:16px}
+  .modal label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+  .modal input,.modal textarea,.modal select{
+    width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:14px;font-family:inherit;color:var(--ink);outline:none;
+  }
+  .modal textarea{resize:vertical;min-height:88px}
+  .modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(224,138,46,.15)}
+  .modal .macts{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+  .modal .close-x{float:right;font-size:20px;color:var(--ink-soft);line-height:1}
+
+  .share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .share-row button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 14px;font-size:13px;color:var(--ink)}
+  .share-row button:hover{border-color:var(--amber);color:var(--amber-deep)}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:960px){
+    :root{--stick:104px}
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .focus-grid{grid-template-columns:1fr}
+    .topic-grid{grid-template-columns:1fr}
+    .rank-wrap{grid-template-columns:1fr}
+    .dyn-grid{grid-template-columns:1fr}
+    .fgrid{grid-template-columns:1fr 1fr}
+    .ana-cols{grid-template-columns:1fr}
+    .submit-band{grid-template-columns:1fr}
+  }
+  @media (max-width:760px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 14px;display:none;box-shadow:0 16px 26px rgba(120,80,30,.12);
+    }
+    nav.main.open{display:flex}
+    .nav-toggle{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:18px}
+    header.site .bar{position:relative;flex-wrap:wrap;gap:12px}
+    .search{order:4;width:100%}
+    .search input{width:100%}
+    .search input:focus{width:100%}
+    .search-hint{width:100%}
+    .authors{grid-template-columns:1fr}
+    .fgrid{grid-template-columns:1fr}
+    .partners{grid-template-columns:1fr}
+    .hero-art .ring{right:0}
+    .stats{gap:18px}
+    .stats b{font-size:22px}
+    .author{flex-direction:row}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="stick-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="notice-roll" id="noticeRoll">
+        <span class="on">新增《湄公河清晨的早餐摊》4K 正片上线，记录老挝姑娘的日常手艺</span>
+        <span>「在地文化」专题第二季开启征稿，报名截止 2027 年 1 月 15 日</span>
+        <span>年度创作者大赛投票通道开放，为本月精品内容投出一票</span>
+      </div>
+      <a class="more" href="#topic">查看专题 →</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap bar">
+      <a class="logo" href="#top">
+        <span class="mark">ສ</span>
+        <span>老挝姑娘太好玩了<small>SAO LAO · 东南亚人文影像官网</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航">☰</button>
+      <nav class="main" id="navMain">
+        <a href="#top">首页</a>
+        <a href="#videos">视频</a>
+        <a href="#topic">专题</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+        <button id="searchBtn" aria-label="搜索">⌕</button>
+        <div class="search-hint" id="searchHint"></div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- ===== 首屏：6:4 大幅图文 ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker"><i></i>品牌官方网站 · 原创正版高清内容</div>
+      <h1>老挝姑娘太好玩了：<em>把东南亚日常</em>拍成值得反复观看的影像</h1>
+      <p class="lede">
+        作为深耕东南亚人文旅行与生活记录的垂直领域品牌，我们以真实、温暖、有力量的镜头语言，
+        搭建面向创作者与企业的高品质内容生态。从湄公河畔的清晨市集，到万象巷口的咖啡小摊，
+        每一支视频都来自长期驻地的原创拍摄，持续运营，值得信赖。
+      </p>
+      <p class="lede" style="margin-top:-8px">
+        老挝姑娘太好玩了官网坚持用户至上与匠心制作：不摆拍、不套模板，用陪伴式纪录还原在地生活的细节与趣味，
+        让观众在轻快的节奏里认识一个多元又包容的东南亚。
+      </p>
+      <div class="stats">
+        <div><b>6,200+</b><span>原创高清视频</span></div>
+        <div><b>180 万</b><span>社区用户与粉丝</span></div>
+        <div><b>46 位</b><span>签约在地创作者</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn solid" href="#videos">▶ 进入视频频道</a>
+        <a class="btn ghost" href="#authors">认识创作者</a>
+        <a class="btn ghost" href="#submit">投稿与报名</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 440'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f8d9a0'/%3E%3Cstop offset='1' stop-color='%23f3a95c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='520' height='440' fill='url(%23sky)'/%3E%3Ccircle cx='400' cy='96' r='52' fill='%23fff2d0' opacity='.85'/%3E%3Cpath d='M0 300 Q130 250 260 296 T520 288 V440 H0Z' fill='%235f7a4b'/%3E%3Cpath d='M0 340 Q150 300 300 340 T520 332 V440 H0Z' fill='%23465f38'/%3E%3Crect x='0' y='368' width='520' height='72' fill='%23384a2c'/%3E%3Cg%3E%3Crect x='96' y='252' width='112' height='96' rx='5' fill='%23e8d6ba'/%3E%3Cpath d='M88 252 L152 206 L216 252Z' fill='%23b8671a'/%3E%3Crect x='128' y='292' width='30' height='56' rx='3' fill='%23a06a35'/%3E%3C/g%3E%3Cg%3E%3Crect x='298' y='266' width='98' height='84' rx='5' fill='%23efdfc4'/%3E%3Cpath d='M292 266 L347 226 L402 266Z' fill='%23c9862a'/%3E%3Crect x='326' y='300' width='26' height='50' rx='3' fill='%23a06a35'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='262' cy='286' r='20' fill='%23f6d2a8'/%3E%3Cpath d='M240 330 q22 -30 44 0 v30 h-44z' fill='%23d9525b'/%3E%3Cpath d='M244 300 q18 -12 36 0 v16 h-36z' fill='%23f2efe6'/%3E%3C/g%3E%3Cpath d='M0 404 Q140 380 280 404 T520 396' stroke='%23f3d6a4' stroke-width='3' fill='none' opacity='.7'/%3E%3C/svg%3E" alt="老挝姑娘太好玩了首屏主视觉：湄公河畔清晨村落与传统屋舍的暖橙剪影">
+      </div>
+      <div class="badge">本周更新 12 支<small>原创 4K · 正版授权</small></div>
+      <div class="ring">官方<br>出品</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 焦点 + 视频流（视频区：一幅重点大图 + 文字列表） ===== -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>本周<span>焦点与热门视频</span></h2>
+      <div class="rule"></div>
+      <a class="more-link" href="#videos">全部精品内容 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-main">
+        <div class="cover">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff4dd'/%3E%3Cstop offset='1' stop-color='%23f6bd72'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g1)'/%3E%3Crect x='0' y='236' width='640' height='124' fill='%23e6cfae'/%3E%3Cg stroke='%23b8671a' stroke-width='4' fill='none'%3E%3Cpath d='M60 236 q40 -46 80 0'/%3E%3Cpath d='M470 236 q46 -52 92 0'/%3E%3C/g%3E%3Crect x='96' y='150' width='168' height='88' rx='8' fill='%23fff'/%3E%3Crect x='116' y='170' width='128' height='10' rx='5' fill='%23e08a2e'/%3E%3Crect x='116' y='190' width='86' height='8' rx='4' fill='%23d9c3a2'/%3E%3Crect x='116' y='208' width='104' height='8' rx='4' fill='%23d9c3a2'/%3E%3Cg%3E%3Ccircle cx='382' cy='148' r='26' fill='%23f6d2a8'/%3E%3Cpath d='M348 236 q34 -58 68 0z' fill='%235f7a4b'/%3E%3Ccircle cx='452' cy='162' r='20' fill='%23f0c79b'/%3E%3Cpath d='M424 236 q28 -46 56 0z' fill='%23d9525b'/%3E%3C/g%3E%3Cg fill='%23c9862a'%3E%3Ccircle cx='300' cy='96' r='6'/%3E%3Ccircle cx='330' cy='82' r='4'/%3E%3Ccircle cx='278' cy='78' r='4'/%3E%3C/g%3E%3C/svg%3E" alt="《湄公河清晨的早餐摊》封面图：摊位木桌与手写价目牌的暖色插画">
+          <span class="play-pill">▶ 18:42 · 高清</span>
+        </div>
+        <div class="focus-body">
+          <div class="tagrow"><span class="tag">日常记录</span><span class="tag">在地文化</span><span class="tag">美食烹饪</span></div>
+          <h3>湄公河清晨的早餐摊：老挝姑娘太好玩了的第一堂课</h3>
+          <p>凌晨五点半，阿妮在河岸支起木桌，糯米饭、烤鱼和木薯糕一样样摆开。镜头跟着她的手指走，记录一顿早餐背后的食材采购、火候与待客之道，也记录她如何用玩笑把陌生旅客都变成熟人。</p>
+          <div class="meta">
+            <span class="who"><span class="mini-ava" style="background:#5f7a4b">妮</span>阿妮妮</span>
+            <span>作者 · 驻万象创作者</span>
+            <span>播放 32.6 万</span>
+            <span>点赞 <b class="likeNum">8,214</b></span>
+            <span>收藏 3,190</span>
+          </div>
+          <div class="acts">
+            <button class="act likeBtn">♡ 点赞</button>
+            <button class="act favBtn">☆ 收藏</button>
+            <button class="act cmtBtn">💬 评论</button>
+            <button class="act copyBtn">🔗 复制链接</button>
+            <button class="act shareBtn">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="vlist">
+        <article class="vitem">
+          <span class="idx">01</span>
+          <div class="vt">
+            <h3>占巴塞咖啡小摊的一天：从摘果到拉花</h3>
+            <p>老挝姑娘太好玩了的在地影像，一半时间在咖啡香里度过，记录高原豆子的采摘与家庭式烘焙。</p>
+            <div class="tagrow"><span class="tag">教程干货</span><span class="tag">生活方式</span></div>
+            <div class="meta"><span>作者 · 苏卡</span><span>播放 21.3 万</span><span>点赞 <b class="likeNum">5,106</b></span><span>收藏 1,880</span></div>
+            <div class="acts"><button class="act likeBtn">♡ 点赞</button><button class="act favBtn">☆ 收藏</button><button class="act cmtBtn">💬 评论</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">02</span>
+          <div class="vt">
+            <h3>雨季的面粉节：三个姑娘和一条糯米饭生产线</h3>
+            <p>节庆前的准备是最热闹的段落，从淘米、蒸制到分装，全是她们自己动手完成的家庭工序。</p>
+            <div class="tagrow"><span class="tag">创作幕后</span><span class="tag">兴趣同好</span></div>
+            <div class="meta"><span>作者 · 玛妮</span><span>播放 18.7 万</span><span>点赞 <b class="likeNum">4,320</b></span><span>收藏 1,462</span></div>
+            <div class="acts"><button class="act likeBtn">♡ 点赞</button><button class="act favBtn">☆ 收藏</button><button class="act cmtBtn">💬 评论</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">03</span>
+          <div class="vt">
+            <h3>慢船南下四天三夜：河边小城的姑娘们怎么生活</h3>
+            <p>旅行见闻与人物访谈结合，镜头跟着慢船靠岸，拜访沿途的染布坊、竹编铺和家庭旅馆。</p>
+            <div class="tagrow"><span class="tag">旅行见闻</span><span class="tag">人物访谈</span></div>
+            <div class="meta"><span>作者 · 老林</span><span>播放 15.9 万</span><span>点赞 <b class="likeNum">3,904</b></span><span>收藏 2,015</span></div>
+            <div class="acts"><button class="act likeBtn">♡ 点赞</button><button class="act favBtn">☆ 收藏</button><button class="act cmtBtn">💬 评论</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">04</span>
+          <div class="vt">
+            <h3>一支视频拍八天：老挝姑娘太好玩了的剪辑思路</h3>
+            <p>创作幕后拆解，讲声画关系、环境音的取舍，以及如何在纪实片里保留自然笑点。</p>
+            <div class="tagrow"><span class="tag">深度测评</span><span class="tag">实用技巧</span></div>
+            <div class="meta"><span>作者 · 阿妮妮</span><span>播放 12.4 万</span><span>点赞 <b class="likeNum">3,155</b></span><span>收藏 2,470</span></div>
+            <div class="acts"><button class="act likeBtn">♡ 点赞</button><button class="act favBtn">☆ 收藏</button><button class="act cmtBtn">💬 评论</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">05</span>
+          <div class="vt">
+            <h3>夜市的手作摊：一个周末学会竹编小灯</h3>
+            <p>她们把摊前的教学浓缩成可跟随的步骤，观众可在留言区领取材料清单与尺寸表。</p>
+            <div class="tagrow"><span class="tag">手作DIY</span><span class="tag">城市探索</span></div>
+            <div class="meta"><span>作者 · 玛妮</span><span>播放 9.8 万</span><span>点赞 <b class="likeNum">2,708</b></span><span>收藏 1,266</span></div>
+            <div class="acts"><button class="act likeBtn">♡ 点赞</button><button class="act favBtn">☆ 收藏</button><button class="act cmtBtn">💬 评论</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S4 专题/企划 ===== -->
+<section class="sec" id="topic" style="background:linear-gradient(180deg,var(--cream),var(--cream-2))">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>专题<span>与企划</span></h2>
+      <p>品牌持续运营的长期内容企划，每一季都由创作者与企业共同打磨，呈现多元包容的东南亚视角。</p>
+      <a class="more-link" href="#submit">报名参与 →</a>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="pill">更新中</span>
+        <div class="st">第一季 · 在地文化</div>
+        <h3>河岸早餐地图</h3>
+        <p>沿着湄公河一路向南，探访十二个小镇的清晨摊位，记录老挝姑娘太好玩了背后最日常的烟火气。</p>
+        <ul>
+          <li>清晨五点半的糯米饭与烤鱼摊</li>
+          <li>家庭式咖啡摊的手冲与拉花</li>
+          <li>桥头豆浆摊的十年熟客</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="pill">已完结</span>
+        <div class="st">第二季 · 创作幕后</div>
+        <h3>一支视频的八天</h3>
+        <p>从勘景、收音到剪辑，完整公开原创精品内容的生产流程，适合想进入纪录影像的初学者参考。</p>
+        <ul>
+          <li>脚本灵感如何从一次闲聊开始</li>
+          <li>环境音采集与声画对位</li>
+          <li>十分钟粗剪到成片的结构调整</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="pill">征稿中</span>
+        <div class="st">第三季 · 影像挑战</div>
+        <h3>镜头里的姑娘们</h3>
+        <p>面向社区的创作者的影像挑战，主题聚焦女性日常与成长陪伴，优秀作品将获得官方推荐位。</p>
+        <ul>
+          <li>提交 3-8 分钟纪实短片</li>
+          <li>作品需为原创且正版授权</li>
+          <li>入选即进入年度投票池</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关键词解析长文（品牌故事与深度解析） ===== -->
+<section class="sec" id="story">
+  <div class="wrap">
+    <div class="analyze">
+      <div class="analyze-head">
+        <span class="num">深度解析</span>
+        <h2>为什么“老挝姑娘太好玩了”能成为一个持续增长的影像品牌</h2>
+      </div>
+      <p>
+        很多观众第一次点进频道，是被这句轻快又好奇的标题吸引。“老挝姑娘太好玩了”并不是一句调侃，而是我们对中国观众观看东南亚影像时真实情绪的提炼：好奇、放松、被逗笑，然后又愿意多停留十分钟。作为一家长期驻地的视频品牌官方网站，我们把这句话当作内容标准——一支片子如果让人看得开心，又能在细节里学到点什么，它才算合格。
+      </p>
+      <div class="ana-cols">
+        <div>
+          <h3>从一句口头禅到一套内容方法</h3>
+          <p>
+            频道最早的一批素材，是创作者在万象租房时随手录下的邻居生活。她们边做家务边聊天，互相打趣，镜头里的人从不刻意看镜头。这种自然状态后来被总结成三条方法：第一，先建立关系再开机，拍摄前至少相处两三天；第二，优先保留没准备过的反应，笑声和停顿都是内容；第三，不替被拍摄者设计台词，字幕只做必要解释。于是“老挝姑娘太好玩了”从一个标题，变成一种可复制的纪实语言。
+          </p>
+          <p>
+            我们也在持续迭代这套方法。比如早餐摊那一集，团队原计划只拍出摊，后来决定增加凌晨的食材采购。画面从昏暗的市场开始，观众才真正理解一碗糯米饭背后的时间成本。这种结构现在成了“在地文化”专题的通用剪辑模板，也被不少社区创作者借鉴，形成良性的内容生态。
+          </p>
+        </div>
+        <div>
+          <h3>真实、温暖与力量：品牌的三条底线</h3>
+          <p>
+            真实意味着不摆拍。我们与创作者签订的协议中明确约定，不得为镜头效果安排虚假情节；温暖意味着尊重，拍摄对象有权随时要求停止；力量意味着有用，每一支片子至少要提供一处可带走的信息，可能是食材配比、可能是路线建议，也可能是一句当地话的读音。这三条底线让品牌在东南亚题材拥挤的赛道里保持了口碑。
+          </p>
+          <p>
+            对合作企业同样如此。我们只接受与内容调性相符的品牌合作，商业信息必须自然出现在场景里，不做生硬口播。也正因如此，老挝姑娘太好玩了官网的粉丝黏性一直不错，用户在评论区讨论最多的是具体的人和具体的地方，而不是广告。
+          </p>
+        </div>
+      </div>
+      <div class="quote">
+        “我们不是去拍奇观，而是去拍一个人怎么过她的一天。”——这是编辑部反复强调的一句话，也是“老挝姑娘太好玩了”这个标题真正的注脚。
+      </div>
+      <div class="ana-cols">
+        <div>
+          <h3>创作者与社区：内容生态的根系</h3>
+          <p>
+            品牌目前签约与合作的在地创作者共 46 位，大部分是长期居住在老挝的年轻人，也包括当地姑娘本人。她们既是拍摄对象，也逐渐成为拍摄者。我们提供基础设备借用、剪辑培训与版权咨询，帮助创作者把兴趣转成稳定产出。社区每月举办的线上分享会，会拆解一支失败的作品，讨论镜头为什么没抓住人，这比只夸好作品更有价值。
+          </p>
+          <p>
+            平台侧则通过专题企划、影像挑战与年度投票，把分散的创作聚成节奏。新人能通过新人榜被看到，成熟创作者则参与品牌深度企划。这种分层机制让内容生态保持新鲜，也让用户对“官方发布”保持信任。
+          </p>
+        </div>
+        <div>
+          <h3>持续的运营与社会责任</h3>
+          <p>
+            视频品牌的难点不在第一支爆款，而在第两百支之后仍保持水准。我们采用小团队长期驻地的模式，把拍摄周期拉长，每季度只做两到三个专题，宁可少发也不乱发。官方发布的内容全部经过双人复核，涉及人物的部分需取得书面同意，涉及版权素材须提供授权凭证。
+          </p>
+          <p>
+            社会责任方面，品牌与当地学校合作开设影像兴趣课，教孩子们用手机记录家乡；部分专题收益用于支持村落的手工艺记录计划。这些工作不会带来直接流量，但它们让“老挝姑娘太好玩了”这句轻松的话，有了更稳的分量。我们希望它长久陪伴观众，也长久陪伴镜头里的那些人。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S5 创作者矩阵（双列简介） ===== -->
+<section class="sec" id="authors" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>创作者<span>矩阵</span></h2>
+      <p>来自不同城市与生活轨迹的创作者，共同构成老挝姑娘太好玩了的原创内容底座。</p>
+      <a class="more-link" href="#submit">申请成为创作者 →</a>
+    </div>
+    <div class="authors">
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#e08a2e,#f6c66b)">妮</div>
+        <div class="ai">
+          <h3>阿妮妮 <span class="badge-s">签约创作者</span></h3>
+          <div class="field">擅长 · 日常记录 / 美食烹饪</div>
+          <p>万象本地创作者，拍了六年家乡的早餐摊与菜市场。她的镜头安静，却总能在最普通的对话里找出笑点，是老挝姑娘太好玩了最早一批内容的主创，也是社区里最愿意回答新人的那位。</p>
+          <div class="nums"><span>作品 <b>186</b></span><span>粉丝 <b>24.6 万</b></span><span>口碑 <b>4.9</b></span></div>
+          <a class="lnk authorMore" data-name="阿妮妮" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#5f7a4b,#96b078)">苏</div>
+        <div class="ai">
+          <h3>苏卡 <span class="badge-s">驻站摄影师</span></h3>
+          <div class="field">擅长 · 教程干货 / 城市探索</div>
+          <p>常驻占巴塞的摄影师，喜欢把技术讲得直白。他的咖啡系列把从摘果到拉花的全过程拆成十二步，被不少初学者当作入门资料。业余时间他带社区朋友做扫街练习，强调先观察再按快门。</p>
+          <div class="nums"><span>作品 <b>142</b></span><span>粉丝 <b>18.2 万</b></span><span>口碑 <b>4.8</b></span></div>
+          <a class="lnk authorMore" data-name="苏卡" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#d9525b,#ee9a8f)">玛</div>
+        <div class="ai">
+          <h3>玛妮 <span class="badge-s">手作方向</span></h3>
+          <div class="field">擅长 · 手作DIY / 兴趣同好</div>
+          <p>在夜市摆过三年手作摊的姑娘，如今把摊位搬进了视频里。她擅长把复杂工序讲成一串可跟随的动作，竹编、染布、纸伞都拍过。她认为手艺的价值在于被使用，所以每条片子都附材料清单。</p>
+          <div class="nums"><span>作品 <b>98</b></span><span>粉丝 <b>11.4 万</b></span><span>口碑 <b>4.9</b></span></div>
+          <a class="lnk authorMore" data-name="玛妮" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#6f7fa3,#a8b5cc)">林</div>
+        <div class="ai">
+          <h3>老林 <span class="badge-s">旅行记录</span></h3>
+          <div class="field">擅长 · 旅行见闻 / 人物访谈</div>
+          <p>做慢旅行内容十年，坚持坐慢船、住家庭旅馆。他在镜头里话不多，提问却总能打开对方的话匣子。慢船四天三夜那支片子，是他和三位创作者共同完成的，被社区称作最有耐心的旅行影像。</p>
+          <div class="nums"><span>作品 <b>121</b></span><span>粉丝 <b>15.9 万</b></span><span>口碑 <b>4.7</b></span></div>
+          <a class="lnk authorMore" data-name="老林" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#8d6e4f,#c3a17b)">普</div>
+        <div class="ai">
+          <h3>普米 <span class="badge-s">新人榜第一</span></h3>
+          <div class="field">擅长 · 治愈影像 / 萌宠日常</div>
+          <p>去年才拿起相机的年轻创作者，靠一组河边洗衣与猫狗日常的短片段被社区发现。她的片子几乎没有解说，全靠环境音与自然光，节奏松弛。编辑部评价她“把生活本来的速度还给了观众”。</p>
+          <div class="nums"><span>作品 <b>37</b></span><span>粉丝 <b>6.8 万</b></span><span>口碑 <b>4.9</b></span></div>
+          <a class="lnk authorMore" data-name="普米" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="big-ava" style="background:linear-gradient(140deg,#4f7c7a,#86b3b1)">乔</div>
+        <div class="ai">
+          <h3>乔伊 <span class="badge-s">访谈主持</span></h3>
+          <div class="field">擅长 · 人物访谈 / 文化访谈</div>
+          <p>做人物内容出身，擅长把访谈做得像聊天。她在频道里负责“镜头里的姑娘们”系列，提问克制，愿意给对方留白。她说自己最想拍的是那些不觉得自己值得被拍的人，这大概也解释了画面的温度。</p>
+          <div class="nums"><span>作品 <b>64</b></span><span>粉丝 <b>9.3 万</b></span><span>口碑 <b>4.8</b></span></div>
+          <a class="lnk authorMore" data-name="乔伊" href="#authors">查看作者档案</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== S6 数据榜单 + 图文索引 ===== -->
+<section class="sec" id="rank">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>热度<span>榜单与内容索引</span></h2>
+      <p>基于最近 30 天社区播放、点赞、收藏与口碑综合计算，每周二更新。</p>
+      <a class="more-link" href="#videos">查看完整榜单 →</a>
+    </div>
+
+    <div class="rank-wrap">
+      <div class="rank-card">
+        <div class="rh">
+          <span>热度榜 · 近 30 天</span>
+          <button class="chipbtn on" data-rank="hot">综合</button>
+          <button class="chipbtn" data-rank="new">新人</button>
+          <button class="chipbtn" data-rank="word">口碑</button>
+        </div>
+        <ul class="rank-list" id="rankList">
+          <li><span class="no">1</span><span class="rt">湄公河清晨的早餐摊<small>阿妮妮 · 日常记录</small></span><span class="heat">32.6 万</span></li>
+          <li><span class="no">2</span><span class="rt">占巴塞咖啡小摊的一天<small>苏卡 · 教程干货</small></span><span class="heat">21.3 万</span></li>
+          <li><span class="no">3</span><span class="rt">雨季的面粉节<small>玛妮 · 创作幕后</small></span><span class="heat">18.7 万</span></li>
+          <li><span class="no">4</span><span class="rt">慢船南下四天三夜<small>老林 · 旅行见闻</small></span><span class="heat">15.9 万</span></li>
+          <li><span class="no">5</span><span class="rt">一支视频拍八天<small>阿妮妮 · 实用技巧</small></span><span class="heat">12.4 万</span></li>
+          <li><span class="no">6</span><span class="rt">夜市的手作摊<small>玛妮 · 手作DIY</small></span><span class="heat">9.8 万</span></li>
+        </ul>
+      </div>
+
+      <ul class="index-list">
+        <li>
+          <span class="ico">🎬</span>
+          <div><h3>影像挑战投稿指北</h3><p>时长、画幅、版权与提交入口的完整说明，报名前请先读一遍。</p></div>
+        </li>
+        <li>
+          <span class="ico">🗺️</span>
+          <div><h3>河岸早餐地图（可下载）</h3><p>十二个摊位的坐标与营业时段，附当地话点单读音。</p></div>
+        </li>
+        <li>
+          <span class="ico">🎧</span>
+          <div><h3>环境音素材包</h3><p>市场、河岸、雨声三组正版音轨，供社区创作者下载使用。</p></div>
+        </li>
+        <li>
+          <span class="ico">📖</span>
+          <div><h3>创作者手册 2.0</h3><p>从建立关系到成片复盘的完整流程，含访谈提问清单。</p></div>
+        </li>
+        <li>
+          <span class="ico">🏆</span>
+          <div><h3>年度投票规则</h3><p>投票时间、票数上限与结果公布方式，官方发布口径为准。</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S6 用户评价（短评列表） ===== -->
+<section class="sec" id="reviews" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>社区<span>评价</span></h2>
+      <p>来自用户与创作者的真实反馈，我们保留不同维度的声音。</p>
+      <a class="more-link" href="#reviews">我要留言 →</a>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#e08a2e">何</span><b>何小满</b><span>看过 41 支视频 · 2026-11-28</span></div>
+      <p>我最喜欢的是没有解说词的那几支。很多旅拍都在告诉你“这里值得来”，但老挝姑娘太好玩了是在告诉你“她们今天在忙什么”。前者看完就忘，后者我会反复看。</p>
+      <div class="cf"><span class="cmt-star">★★★★★</span><button class="cmtLike">♡ 12</button><button class="cmtBtn">回复</button></div>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#5f7a4b">林</span><b>林深见鹿</b><span>创作者 · 2026-11-22</span></div>
+      <p>剪辑思路那支我做了笔记。尤其是环境音的取舍部分，以前我总觉得要铺满音乐才不空，现在敢留白了。希望官方多发这种偏技术的干货。</p>
+      <div class="cf"><span class="cmt-star">★★★★★</span><button class="cmtLike">♡ 9</button><button class="cmtBtn">回复</button></div>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#6f7fa3">周</span><b>周末不加班</b><span>2026-11-19</span></div>
+      <p>咖啡那期后半段拉花镜头有点长，我中途退出去又进来的。内容本身很好，但节奏可以再紧一点。四星。</p>
+      <div class="cf"><span class="cmt-star">★★★★☆</span><button class="cmtLike">♡ 4</button><button class="cmtBtn">回复</button></div>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#d9525b">阿</span><b>阿姨不加冰</b><span>2026-11-15</span></div>
+      <p>带我妈一起看的早餐摊，她居然边看边记糯米饭的做法。这种片子难得的是不猎奇，把人当人拍，真的很温暖。</p>
+      <div class="cf"><span class="cmt-star">★★★★★</span><button class="cmtLike">♡ 18</button><button class="cmtBtn">回复</button></div>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#8d6e4f">小</span><b>小河酱</b><span>2026-11-09</span></div>
+      <p>希望增加字幕语言选项，有些当地话的发音我很想跟读，但只看到一种字幕。另外早餐地图下载页如果能标清营业季节就更好了。</p>
+      <div class="cf"><span class="cmt-star">★★★★☆</span><button class="cmtLike">♡ 6</button><button class="cmtBtn">回复</button></div>
+    </div>
+
+    <div class="cmt">
+      <div class="ch"><span class="cava" style="background:#4f7c7a">T</span><b>Traveler_T</b><span>2026-10-30</span></div>
+      <p>慢船那期把我看哭了，说不上来为什么。可能因为镜头里的人没有在表演生活，而是在生活。老挝姑娘太好玩了这个名字有点轻，但内容很重，希望品牌一直这样拍下去。</p>
+      <div class="cf"><span class="cmt-star">★★★★★</span><button class="cmtLike">♡ 25</button><button class="cmtBtn">回复</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 企业动态 + 合作品牌 ===== -->
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>企业动态<span>与合作伙伴</span></h2>
+      <p>官方发布、内容更新与合作信息，均在此处同步。</p>
+    </div>
+    <div class="dyn-grid">
+      <div>
+        <div class="timeline">
+          <div class="tl-item">
+            <time>2026 / 11 / 26</time>
+            <h3>“在地文化”第二季完成拍摄</h3>
+            <p>摄制组结束为期 26 天的河岸线路，正片将于 12 月中旬分批上线。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 / 11 / 12</time>
+            <h3>创作者培训计划第三期开放报名</h3>
+            <p>面向社区新人的剪辑与收音基础课，共 8 次线上分享，名额 120 人。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 / 10 / 30</time>
+            <h3>原创内容库突破 6200 支</h3>
+            <p>全部正版授权，支持创作者在合规范围内引用与二次创作。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 / 10 / 08</time>
+            <h3>与当地学校合作的影像兴趣课开课</h3>
+            <p>首批 32 名学员用手机记录家乡，结课作品将在官网专题中展映。</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="partners">
+          <div class="partner"><span class="pm" style="background:#5f7a4b">豆</span>高原咖啡合作社</div>
+          <div class="partner"><span class="pm" style="background:#e08a2e">宿</span>河岸家庭旅馆联盟</div>
+          <div class="partner"><span class="pm" style="background:#d9525b">织</span>传统织染工坊</div>
+          <div class="partner"><span class="pm" style="background:#6f7fa3">旅</span>慢旅行线路平台</div>
+          <div class="partner"><span class="pm" style="background:#8d6e4f">器</span>影像器材租赁站</div>
+          <div class="partner"><span class="pm" style="background:#4f7c7a">校</span>在地影像教育计划</div>
+        </div>
+        <div style="margin-top:20px;background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px">
+          <h3 style="font-size:15px;margin-bottom:6px">品牌合作说明</h3>
+          <p style="font-size:13px;color:var(--ink-soft)">
+            我们仅为与内容调性相符的品牌提供合作方案，商业信息需自然融入场景，不做硬性口播。
+            老挝姑娘太好玩了官网保留内容审核与拒绝权，合作请通过下方联系入口提交资料。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 FAQ ===== -->
+<section class="sec" id="faq" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见<span>问题</span></h2>
+      <p>关于观看、投稿与合作的高频问题，点击标题展开。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>“老挝姑娘太好玩了”是官方频道吗？内容是否原创？</summary>
+        <div class="fa">是。本站为该视频品牌的官方网站，页面内标注“官方发布”的内容均由驻地团队或签约创作者原创拍摄，画面与音轨使用均有正版授权凭证，可在合作沟通时提供。</div>
+      </details>
+      <details class="faq">
+        <summary>视频可以下载吗？能否用于二次剪辑？</summary>
+        <div class="fa">社区创作者可在“内容索引”页领取素材包，下载正版环境音与部分授权片段。完整正片如需引用，请先通过联系入口提交用途说明，审核通过后会提供高清文件与授权范围。</div>
+      </details>
+      <details class="faq">
+        <summary>投稿有什么要求？多久能收到回复？</summary>
+        <div class="fa">作品需为 3-8 分钟纪实短片，原创且取得被拍摄者同意，画幅不限但建议 16:9。提交后 7 个工作日内会收到初审结果，通过后将进入编辑复核，复核周期约 10 天。</div>
+      </details>
+      <details class="faq">
+        <summary>如何参加年度投票与影像挑战？</summary>
+        <div class="fa">每年 12 月开放投票通道，社区用户每人每天可投 3 票；影像挑战需先报名，报名截止后统一提交作品。具体时间以公告条与专题页为准，结果在官网公示。</div>
+      </details>
+      <details class="faq">
+        <summary>品牌如何选择合作对象？</summary>
+        <div class="fa">我们优先选择与内容调性相符、尊重被拍摄者的品牌，如在地农业、手工艺、住宿与教育项目。合作信息会自然出现在场景中，不接受打断叙事的硬广植入。</div>
+      </details>
+      <details class="faq">
+        <summary>页面上的播放与点赞数据是实时的吗？</summary>
+        <div class="fa">展示数据为最近一次同步的结果，仅用于呈现内容热度，非实时接口。点赞与收藏按钮为前端交互演示，不会永久保存。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 投稿/联系 ===== -->
+<section class="sec" id="submit">
+  <div class="wrap">
+    <div class="submit-band">
+      <div>
+        <h2>把你的镜头交给我们</h2>
+        <p>
+          无论你是在地创作者、旅行记录者，还是刚拿起相机的新人，老挝姑娘太好玩了都欢迎你的投稿。
+          我们提供选题建议、剪辑反馈与正版素材支持，优秀作品将进入官方推荐位，并参与年度投票。
+        </p>
+        <div class="cta" style="margin-top:20px">
+          <button class="btn solid" id="submitOpen">立即投稿 / 报名</button>
+          <button class="btn ghost" id="shareOpen" style="background:transparent;border-color:#7d6547;color:#ffe9c9">分享给朋友</button>
+        </div>
+      </div>
+      <div class="submit-side">
+        <div><i></i>投稿邮箱：creator@saolao-studio.example</div>
+        <div><i></i>合作联系：brand@saolao-studio.example</div>
+        <div><i></i>工作时间：周一至周五 10:00 - 19:00</div>
+        <div><i></i>驻地地址：万象市河岸片区内容制作基地</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S8 页脚 ===== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="flogo"><span class="mark">ສ</span>老挝姑娘太好玩了</div>
+        <p>
+          专注东南亚人文旅行与生活记录的视频品牌，官方网站持续运营原创精品内容，
+          深耕在地文化，与 46 位创作者共同构建真实、温暖、值得信赖的内容生态。
+        </p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#videos">视频频道</a></li>
+          <li><a href="#topic">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#submit">投稿与报名</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">社区评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <p style="font-size:13px">
+          老挝姑娘太好玩了官方网站 · 版权所有<br>
+          正版高清内容 · 未经授权请勿转载<br>
+          内容合作与授权请通过投稿入口联系
+        </p>
+      </div>
+    </div>
+    <div class="fcopy">
+      <span>© 2026 老挝姑娘太好玩了 官方网站 · 保留所有权利</span>
+      <span>持续运营中 · 用户至上 · 匠心制作 · 备案号：示例备 2026-0012 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal">
+    <button class="close-x" data-close="submitModal" aria-label="关闭">✕</button>
+    <h3>投稿 / 报名</h3>
+    <p class="sub">填写基本信息，我们会在 7 个工作日内回复初审结果。</p>
+    <label for="smName">你的昵称</label>
+    <input id="smName" type="text" placeholder="例如：阿妮妮">
+    <label for="smType">投稿类型</label>
+    <select id="smType">
+      <option>纪实短片投稿</option>
+      <option>影像挑战报名</option>
+      <option>创作者入驻申请</option>
+      <option>品牌合作咨询</option>
+    </select>
+    <label for="smDesc">作品简介 / 合作说明</label>
+    <textarea id="smDesc" placeholder="简述内容主题、拍摄地、时长与授权情况"></textarea>
+    <div class="macts">
+      <button class="btn ghost" data-close="submitModal">取消</button>
+      <button class="btn solid" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal">
+    <button class="close-x" data-close="shareModal" aria-label="关闭">✕</button>
+    <h3>分享这支内容</h3>
+    <p class="sub">把老挝姑娘太好玩了的精品内容分享给朋友。</p>
+    <div class="share-row">
+      <button data-share="微信">微信</button>
+      <button data-share="微博">微博</button>
+      <button data-share="QQ">QQ</button>
+      <button data-share="复制链接" id="shareCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <button class="close-x" data-close="authorModal" aria-label="关闭">✕</button>
+    <h3 id="amTitle">作者档案</h3>
+    <p class="sub">以下为创作者公开档案，更多作品可在视频频道查看。</p>
+    <p id="amBody" style="font-size:14px;color:var(--ink-soft)"></p>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="cmtModal">
+  <div class="modal">
+    <button class="close-x" data-close="cmtModal" aria-label="关闭">✕</button>
+    <h3>写下你的评论</h3>
+    <p class="sub">友善交流，尊重镜头里的人。</p>
+    <textarea id="cmtText" placeholder="说说你对这支片子的感受"></textarea>
+    <div class="macts">
+      <button class="btn ghost" data-close="cmtModal">取消</button>
+      <button class="btn solid" id="cmtSend">发布</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var stickH = 112;
+  function adjustStick(){
+    var el = document.querySelector('.stick-top');
+    if(el){ document.documentElement.style.setProperty('--stick', el.offsetHeight + 'px'); }
+  }
+  adjustStick();
+  window.addEventListener('resize', adjustStick);
+
+  /* 公告轮播 */
+  var rolls = document.querySelectorAll('#noticeRoll span');
+  var ri = 0;
+  if(rolls.length > 1){
+    setInterval(function(){
+      rolls[ri].classList.remove('on');
+      ri = (ri + 1) % rolls.length;
+      rolls[ri].classList.add('on');
+    }, 4200);
+  }
+
+  /* 移动导航 */
+  var navToggle = document.getElementById('navToggle');
+  var navMain = document.getElementById('navMain');
+  navToggle.addEventListener('click', function(){
+    navMain.classList.toggle('open');
+  });
+  navMain.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ navMain.classList.remove('open'); });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var pool = ['早餐摊','占巴塞咖啡','面粉节','慢船南下','剪辑思路','夜市手作','阿妮妮','苏卡','玛妮','老林','普米','乔伊','在地文化','影像挑战'];
+  function doSearch(){
+    var q = input.value.trim();
+    if(!q){
+      hint.classList.remove('on');
+      return;
+    }
+    var hits = pool.filter(function(x){ return x.indexOf(q) > -1; });
+    if(hits.length){
+      hint.innerHTML = '找到 <b>' + hits.length + '</b> 条相关内容：' + hits.slice(0,6).map(function(h){ return '<b>'+h+'</b>'; }).join('、');
+    }else{
+      hint.innerHTML = '暂无与「<b>' + q.replace(/[<>&]/g,'') + '</b>」完全匹配的内容，试试“早餐”“咖啡”或创作者昵称。';
+    }
+    hint.classList.add('on');
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  input.addEventListener('input', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ hint.classList.remove('on'); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.closest('.vt') || btn.closest('.focus-body');
+      var target = body ? body.querySelector('.likeNum') : null;
+      if(btn.classList.toggle('on')){
+        btn.textContent = '♥ 已赞';
+        if(target){
+          var n = parseInt(target.textContent.replace(/,/g,''),10) + 1;
+          target.textContent = n.toLocaleString('en-US');
+        }
+        toast('点赞成功，感谢支持原创');
+      }else{
+        btn.textContent = '♡ 点赞';
+        if(target){
+          var m = parseInt(target.textContent.replace(/,/g,''),10) - 1;
+          target.textContent = Math.max(0,m).toLocaleString('en-US');
+        }
+        toast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.favBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏夹');
+      }else{
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){ document.getElementById(id).classList.add('on'); }
+  function closeModal(id){ document.getElementById(id).classList.remove('on'); }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m){ m.classList.remove('on'); } });
+  });
+
+  /* 评论按钮 */
+  document.querySelectorAll('.cmtBtn').forEach(function(b){
+    b.addEventListener('click', function(){ openModal('cmtModal'); });
+  });
+  document.getElementById('cmtSend').addEventListener('click', function(){
+    var t = document.getElementById('cmtText').value.trim();
+    if(!t){ toast('请先写点什么再发布'); return; }
+    document.getElementById('cmtText').value = '';
+    closeModal('cmtModal');
+    toast('评论已发布，感谢你的真实反馈');
+  });
+  document.querySelectorAll('.cmtLike').forEach(function(b){
+    b.addEventListener('click', function(){
+      var n = parseInt(b.textContent.replace(/[^\d]/g,''),10) || 0;
+      if(b.classList.toggle('on')){
+        b.textContent = '♥ ' + (n+1);
+      }else{
+        b.textContent = '♡ ' + Math.max(0,n-1);
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var text = '老挝姑娘太好玩了 官方网站 · 精品内容推荐';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); }).catch(function(){ toast('复制成功（请手动粘贴）'); });
+    }else{
+      toast('链接已复制');
+    }
+  }
+  document.querySelectorAll('.copyBtn').forEach(function(b){ b.addEventListener('click', copyLink); });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyLink(); closeModal('shareModal');
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.shareBtn').forEach(function(b){
+    b.addEventListener('click', function(){ openModal('shareModal'); });
+  });
+  document.getElementById('shareOpen').addEventListener('click', function(){ openModal('shareModal'); });
+  document.querySelectorAll('.share-row button[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.getAttribute('data-share');
+      closeModal('shareModal');
+      toast('已生成' + k + '分享卡片，请前往对应应用粘贴');
+    });
+  });
+
+  /* 投稿 */
+  document.getElementById('submitOpen').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('smName').value.trim();
+    if(!name){ toast('请填写你的昵称'); return; }
+    closeModal('submitModal');
+    toast('提交成功，我们将于 7 个工作日内回复');
+  });
+
+  /* 作者弹窗 */
+  var authorInfo = {
+    '阿妮妮':'驻万象创作者，专注日常记录与美食烹饪。六年时间拍摄家乡的早餐摊与菜市场，作品 186 支，粉丝 24.6 万。她的镜头安静，却总能在最普通的对话里找出笑点，是社区里最愿意回答新人的创作者之一。',
+    '苏卡':'常驻占巴塞的摄影师，擅长教程干货与城市探索。作品 142 支，粉丝 18.2 万。他的咖啡系列把从摘果到拉花的全过程拆成十二步，被初学者当作入门资料，也常带社区朋友做扫街练习。',
+    '玛妮':'手作方向创作者，在夜市摆过三年手作摊。作品 98 支，粉丝 11.4 万。她把竹编、染布、纸伞等工序讲成一串可跟随的动作，每条片子都附材料清单，强调手艺的价值在于被使用。',
+    '老林':'慢旅行内容创作者，坚持坐慢船、住家庭旅馆。作品 121 支，粉丝 15.9 万。他的慢船四天三夜系列被社区称作最有耐心的旅行影像，提问克制，总能打开对方的话匣子。',
+    '普米':'新人榜第一的年轻创作者，擅长治愈影像与萌宠日常。作品 37 支，粉丝 6.8 万。她的片子几乎不用解说，全靠环境音与自然光，被评价为“把生活本来的速度还给了观众”。',
+    '乔伊':'访谈主持方向创作者，作品 64 支，粉丝 9.3 万。负责“镜头里的姑娘们”系列，提问克制、愿意留白。她说最想拍的是那些不觉得自己值得被拍的人。'
+  };
+  document.querySelectorAll('.authorMore').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var n = a.getAttribute('data-name');
+      document.getElementById('amTitle').textContent = n + ' · 创作者档案';
+      document.getElementById('amBody').textContent = authorInfo[n] || '暂无更多公开信息。';
+      openModal('authorModal');
+    });
+  });
+
+  /* 榜单切换 */
+  var rankData = {
+    hot: [
+      ['湄公河清晨的早餐摊','阿妮妮 · 日常记录','32.6 万'],
+      ['占巴塞咖啡小摊的一天','苏卡 · 教程干货','21.3 万'],
+      ['雨季的面粉节','玛妮 · 创作幕后','18.7 万'],
+      ['慢船南下四天三夜','老林 · 旅行见闻','15.9 万'],
+      ['一支视频拍八天','阿妮妮 · 实用技巧','12.4 万'],
+      ['夜市的手作摊','玛妮 · 手作DIY','9.8 万']
+    ],
+    new: [
+      ['河边洗衣与猫狗日常','普米 · 治愈影像','6.4 万'],
+      ['雨季里的纸伞铺','玛妮 · 手作DIY','5.1 万'],
+      ['桥头豆浆摊的熟客','阿妮妮 · 日常记录','4.7 万'],
+      ['慢船靠岸的三分钟','老林 · 旅行见闻','4.2 万'],
+      ['菜市场里的算术课','苏卡 · 城市探索','3.8 万'],
+      ['镜头里的姑娘们 试播','乔伊 · 人物访谈','3.1 万']
+    ],
+    word: [
+      ['慢船南下四天三夜','老林 · 旅行见闻','4.9 口碑'],
+      ['湄公河清晨的早餐摊','阿妮妮 · 日常记录','4.9 口碑'],
+      ['河边洗衣与猫狗日常','普米 · 治愈影像','4.9 口碑'],
+      ['夜市的手作摊','玛妮 · 手作DIY','4.8 口碑'],
+      ['镜头里的姑娘们 试播','乔伊 · 人物访谈','4.8 口碑'],
+      ['占巴塞咖啡小摊的一天','苏卡 · 教程干货','4.8 口碑']
+    ]
+  };
+  document.querySelectorAll('.chipbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.chipbtn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      var key = b.getAttribute('data-rank');
+      var arr = rankData[key] || rankData.hot;
+      var ul = document.getElementById('rankList');
+      ul.innerHTML = arr.map(function(item, i){
+        return '<li><span class="no">'+(i+1)+'</span><span class="rt">'+item[0]+'<small>'+item[1]+'</small></span><span class="heat">'+item[2]+'</span></li>';
+      }).join('');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+
+  /* FAQ 互斥（可选体验） */
+  document.querySelectorAll('details.faq').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        document.querySelectorAll('details.faq').forEach(function(o){
+          if(o !== d){ o.open = false; }
+        });
+      }
+    });
+  });
+})();
+</script>
+</body>
+  </html>
